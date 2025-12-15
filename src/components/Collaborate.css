@@ -1,0 +1,61 @@
+.collaborate {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 4rem;
+}
+
+.collaborate-image {
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 4rem;
+}
+
+.collaborate-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.collaborate-content {
+  text-align: center;
+  max-width: 950px;
+}
+
+.collaborate-content h2 {
+  font-size: 3.75rem;
+  font-weight: 500;
+  margin: 0 0 2rem 0;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: white;
+}
+
+.collaborate-content p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #b3b3b3;
+  margin: 0 0 3rem 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .collaborate {
+    padding: 4rem 2rem;
+  }
+
+  .collaborate-content h2 {
+    font-size: 2.5rem;
+  }
+
+  .collaborate-content p {
+    font-size: 1rem;
+  }
+}

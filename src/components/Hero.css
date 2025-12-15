@@ -1,0 +1,461 @@
+/* Hero Section - Clean & Simple */
+.hero-section {
+  min-height: 100vh;
+  background: #1a1a1a;
+  color: white;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* Simple Navigation */
+.simple-nav {
+  padding: 2.5rem 4rem 2rem;
+  position: relative;
+  z-index: 50;
+  background: #1a1a1a;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-wrapper {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #262626;
+  border-radius: 999px;
+  padding: 1.2rem 3rem;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.7);
+  position: relative;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  flex: 1;
+}
+
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111111;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.logo-box {
+  background: #f5eb3b;
+  padding: 10px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.logo-img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.nav-link,
+.nav-link-center {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover,
+.nav-link-center:hover {
+  color: #f5eb3b;
+}
+
+.nav-link-center-active {
+  color: #1a1a1a;
+  background: #f5eb3b;
+  padding: 0.55rem 1.4rem;
+  border-radius: 999px;
+}
+
+.signup-button {
+  background: #f5eb3b;
+  color: #1a1a1a;
+  border: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.signup-button:hover {
+  background: #ede535;
+}
+
+/* Hero Main Area */
+.hero-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 4rem 4rem;
+  position: relative;
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Hero Visual Container */
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+/* Central Image Grid */
+.central-grid {
+  position: relative;
+  width: 100%;
+  max-width: 750px;
+  z-index: 2;
+}
+
+.central-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+}
+
+/* Floating Images */
+.float-img {
+  position: absolute;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.img-left-top {
+  width: 150px;
+  left: 30px;
+  top: 80px;
+}
+
+.img-left-bottom {
+  width: 140px;
+  left: 10px;
+  bottom: 50px;
+}
+
+.img-right-top {
+  width: 140px;
+  right: 30px;
+  top: 100px;
+}
+
+/* Hero Text Content */
+.hero-text-content {
+  text-align: center;
+  z-index: 10;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 0.5rem;
+}
+
+.hero-title {
+  font-size: 5.5rem;
+  font-weight: 500;
+  margin: 0 0 2rem 0;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: white;
+}
+
+.hero-subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  color: #b3b3b3;
+  flex-wrap: wrap;
+}
+
+.subtitle-text {
+  font-weight: 400;
+}
+
+.role-selector-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.role-selector-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.role-selector-btn:hover {
+  background: #222;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.role-text {
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.arrow-down {
+  color: #999;
+  font-size: 0.7rem;
+  margin-left: 0.25rem;
+  line-height: 1;
+}
+
+.arrow-right {
+  color: #f5eb3b;
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-left: 0.75rem;
+  line-height: 1;
+}
+
+.role-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 180px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.role-option {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: inherit;
+}
+
+.role-option:hover {
+  background: #222;
+}
+
+/* Brand Logos Strip */
+.brand-strip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3.5rem;
+  flex-wrap: wrap;
+  padding: 3rem 2rem;
+  opacity: 0.35;
+}
+
+.brand {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+}
+
+.brand-slashes {
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+
+.brand-oprah {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.brand-logo-img {
+  height: 20px;
+  width: auto;
+  opacity: 0.35;
+  filter: brightness(0) invert(1);
+  object-fit: contain;
+}
+
+.brand-logo-img.brand-apple {
+  height: 24px;
+}
+
+.brand-logo-img.brand-wb {
+  height: 22px;
+}
+
+.brand-logo-img.brand-disney {
+  height: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+  .central-grid {
+    max-width: 650px;
+  }
+
+  .hero-title {
+    font-size: 5rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .simple-nav {
+    padding: 1.25rem 2rem;
+  }
+
+  .central-grid {
+    max-width: 550px;
+  }
+
+  .img-left-top {
+    width: 130px;
+  }
+
+  .img-left-bottom {
+    width: 120px;
+    bottom: 80px;
+  }
+
+  .img-right-top {
+    width: 120px;
+  }
+
+  .hero-title {
+    font-size: 4.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-center {
+    position: relative;
+    left: auto;
+    transform: none;
+  }
+
+  .nav-wrapper {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .nav-left,
+  .nav-right,
+  .nav-center {
+    justify-content: center;
+  }
+
+  .float-img {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-link {
+    font-size: 0.85rem;
+  }
+
+  .hero-text-content {
+    margin-top: 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .hero-subtitle {
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+  }
+
+  .brand-strip {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .simple-nav {
+    padding: 1rem;
+  }
+
+  .nav-left,
+  .nav-right,
+  .nav-center {
+    gap: 1rem;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .role-dropdown {
+    font-size: 1rem;
+  }
+
+  .brand-strip {
+    gap: 1.5rem;
+  }
+
+  .brand {
+    font-size: 0.7rem;
+  }
+}
